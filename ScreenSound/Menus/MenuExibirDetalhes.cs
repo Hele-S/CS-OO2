@@ -16,9 +16,8 @@ internal class MenuExibirDetalhes : Menu
 
                 Banda banda = bandasRegistradas[nomeDaBanda];
                 Console.WriteLine($"\nA média da banda {nomeDaBanda} é {banda.Media}.");
-                /**
-                * ESPAÇO RESERVADO PARA COMPLETAR A FUNÇÃO
-                */
+                Console.WriteLine($"{(banda.Albuns.Count > 0 ? $"Albuns da banda:\n{string.Join("\n", banda.Albuns.Select(e => (e.Nome + ", Média: " + e.Media)))}":"Essa banda não possuí albuns ainda")}"
+                    );
                 Console.WriteLine("Digite uma tecla para votar ao menu principal");
                 Console.ReadKey();
                 Console.Clear();

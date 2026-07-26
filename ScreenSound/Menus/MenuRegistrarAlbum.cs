@@ -10,11 +10,10 @@ internal class MenuRegistrarAlbum : Menu
         string nomeDaBanda = Console.ReadLine()!;
         if (bandasRegistradas.ContainsKey(nomeDaBanda))
         {
+            Banda banda = bandasRegistradas[nomeDaBanda];
             Console.Write("Agora digite o título do álbum: ");
             string tituloAlbum = Console.ReadLine()!;
-            /**
-             * ESPAÇO RESERVADO PARA COMPLETAR A FUNÇÃO
-             */
+            banda.AdicionarAlbum(new Album(tituloAlbum)); 
             Console.WriteLine($"O álbum {tituloAlbum} de {nomeDaBanda} foi registrado com sucesso!");
             Thread.Sleep(4000);
         }
